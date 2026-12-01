@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Playback Plus",
-  "version": "2.0.37",
+  "version": "2.0.38",
   "description": "Player tools for YouTube, Crunchyroll, HBO Max, and Disney+: skipping, playback speed, and shortcuts.",
   "permissions": [
     "storage",
@@ -61,12 +61,19 @@
         "settings.js",
         "content.js",
         "youtube-sidebar.js",
-        "jump-ahead.js"
+        "jump-ahead.js",
+        "youtube-speed.js"
       ],
       "css": [
         "styles.css"
       ],
       "run_at": "document_idle"
+    },
+    {
+      "matches": ["*://youtube.com/*", "*://*.youtube.com/*"],
+      "js": ["youtube-speed-bridge.js"],
+      "world": "MAIN",
+      "run_at": "document_start"
     },
     {
       "matches": [

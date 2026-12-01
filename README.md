@@ -7,7 +7,8 @@ and Chrome. Previously called YouTube Hide; updating keeps your existing setting
 
 - Master switch pauses all tools without discarding preferences. Each site also has
   its own enable switch. Changes apply to already-open supported tabs and player frames.
-- **YouTube:** toggle Jump ahead auto-skipping and the four feed filters separately.
+- **YouTube:** toggle Jump ahead auto-skipping, the macOS Cmd+Shift+< slow-down shortcut,
+  and the four feed filters separately.
 - **Crunchyroll:** toggle intro auto-skipping and the in-player speed picker separately.
   Change saved speed directly in the popup with a 0.25x–4x slider and common presets;
   it shares the same local preference as the in-player picker. Turning the picker off
@@ -43,6 +44,14 @@ Subscription section headings are kept separate from the shortcut, so the expand
 guide displays Watch later as its own full-width row without wrapping its label.
 Toggle **Watch later in sidebar** in the popup to restore Watch later to the You
 menu independently of Shorts filtering. Both preferences apply to open tabs.
+
+On macOS, **Cmd+Shift+<** lowers playback speed one step: the reverse of YouTube's
+native Shift+> (or Shift+< on Swedish and other ISO keyboards). It steps through the
+player's own speed list, so the native shortcut and speed menu stay in sync. Toggle
+**⌘⇧< lowers speed** in the popup; the toggle appears only on Macs. Text fields keep the
+key. On Swedish layouts macOS also uses Cmd+Shift+< for "Move focus to next window".
+If the shortcut does nothing, turn that off in System Settings > Keyboard > Keyboard
+Shortcuts > Keyboard.
 
 Also automatically clicks the player's visible **Jump ahead** button for successive segments.
 The `ytSpecTouchFeedbackShapeFill` class alone is not enough: the enclosing button

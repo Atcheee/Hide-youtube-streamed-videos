@@ -29,6 +29,7 @@
     disneyplusRemoveDimmingEnabled: true,
     youtubeAutoJumpEnabled: true,
     youtubeWatchLaterShortcutEnabled: true,
+    youtubeSlowerShortcutEnabled: true,
     crunchyrollAutoSkipEnabled: true,
     crunchyrollSpeedEnabled: true,
     crunchyrollFiveSecondSeekEnabled: false,

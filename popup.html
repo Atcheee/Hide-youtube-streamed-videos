@@ -33,10 +33,11 @@
       </div>
 
       <section id="youtube-panel" class="site-panel" role="tabpanel" aria-labelledby="youtube-tab">
-        <label class="toggle site-enable"><span><strong>Enable YouTube tools</strong><small>Filtering and one-time auto-skip</small></span><input data-setting="youtubeEnabled" type="checkbox" role="switch" disabled /><span class="switch" aria-hidden="true"></span></label>
+        <label class="toggle site-enable"><span><strong>Enable YouTube tools</strong></span><input data-setting="youtubeEnabled" type="checkbox" role="switch" disabled /><span class="switch" aria-hidden="true"></span></label>
         <fieldset id="youtube-options" class="settings-group" disabled>
           <legend>Player</legend>
           <label class="toggle"><span><strong>Auto “Jump ahead”</strong><small>Skip each segment once. Rewinds stay yours.</small></span><input data-setting="youtubeAutoJumpEnabled" type="checkbox" role="switch" /><span class="switch" aria-hidden="true"></span></label>
+          <label id="youtube-slower-shortcut" class="toggle compact" title="Lower playback speed one step, the reverse of Shift+&gt;" hidden><span>⌘⇧&lt; lowers speed</span><input data-setting="youtubeSlowerShortcutEnabled" type="checkbox" role="switch" /><span class="switch" aria-hidden="true"></span></label>
           <p class="group-label">Feed and sidebar</p>
           <label class="toggle compact"><span>Hide streamed videos</span><input id="streamed-toggle" data-setting="hideStreamedEnabled" type="checkbox" role="switch" /><span class="switch" aria-hidden="true"></span></label>
           <label class="toggle compact" title="Hide Shorts in the feed and sidebar"><span>Hide Shorts</span><input id="shorts-toggle" data-setting="hideShortsEnabled" type="checkbox" role="switch" /><span class="switch" aria-hidden="true"></span></label>
