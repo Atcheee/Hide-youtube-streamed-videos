@@ -600,12 +600,15 @@ test("polling leaves a real video-surface hover alone while still clicking ready
 test("layout boundary events cannot unmask unattended title, controls, or fullscreen arrow", async (t) => {
   const page = setup(t, "");
   const { timeline } = addTimeline(page);
-  page.player.insertAdjacentHTML("beforeend", '<div class="ytp-chrome-top">Title</div><div class="ytp-chrome-bottom"></div><div class="ytp-fullscreen-grid"></div>');
+  page.player.insertAdjacentHTML("beforeend", '<div class="ytp-chrome-top">Title</div><div class="ytp-chrome-bottom"></div><div class="ytp-fullscreen-grid"></div>' +
+    '<div class="ytp-overlays-container"><div class="ytp-overlay-top-right"><div class="ytp-chrome-top-buttons"></div>' +
+    '<button class="ytp-playlist-menu-button ytp-button" aria-label="Playlist"></button></div></div>');
   await page.flush();
   for (const type of ["pointerover", "mouseover", "pointerenter", "mouseenter"]) {
     page.userEvent(type, timeline);
   }
-  for (const selector of [".ytp-chrome-top", ".ytp-chrome-bottom", ".ytp-fullscreen-grid"]) {
+  for (const selector of [".ytp-chrome-top", ".ytp-chrome-bottom", ".ytp-fullscreen-grid",
+    ".ytp-chrome-top-buttons", ".ytp-playlist-menu-button"]) {
     assert.equal(page.window.getComputedStyle(page.player.querySelector(selector)).opacity, "0");
   }
   page.userPointerMove(timeline);

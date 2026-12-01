@@ -41,7 +41,7 @@
   function hasInteractiveUi(player) {
     const focused = document.activeElement;
     if (document.hasFocus() && focused instanceof Element && player.contains(focused) && focused.matches(":focus-visible") &&
-        focused.closest('.ytp-chrome-bottom, .ytp-chrome-top, .ytp-popup, [role="menu"], [role="dialog"], .caption-window')) return true;
+        focused.closest('.ytp-chrome-bottom, .ytp-chrome-top, .ytp-chrome-top-buttons, .ytp-playlist-menu-button, .ytp-popup, [role="menu"], [role="dialog"], .caption-window')) return true;
     return [...player.querySelectorAll('.ytp-popup, .ytp-settings-menu, [role="menu"], [role="dialog"]')].some(isAvailable);
   }
 
@@ -414,7 +414,7 @@
           pointerPlayer = targetPlayer;
           pointerPressed = Boolean(input.buttons & 1);
           pointerOverControls = Boolean(targetPlayer && input.target.closest(
-            ".ytp-chrome-bottom, .ytp-chrome-top, .ytp-progress-bar-container, .ytp-progress-bar, .ytp-popup, .ytp-fullscreen-quick-actions, .ytp-fullscreen-grid"));
+            ".ytp-chrome-bottom, .ytp-chrome-top, .ytp-chrome-top-buttons, .ytp-playlist-menu-button, .ytp-progress-bar-container, .ytp-progress-bar, .ytp-popup, .ytp-fullscreen-quick-actions, .ytp-fullscreen-grid"));
           lastPointerActivity = Date.now();
           if (!targetPlayer) { scheduleScan(); return; }
         }
