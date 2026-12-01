@@ -15,7 +15,7 @@
     revision: 0
   }));
   const saveStatus = document.getElementById("save-status");
-  // Cmd+Shift+< exists only on macOS keyboards; hide its toggle elsewhere.
+  // The Ctrl+Shift+< slow-down shortcut is macOS-only; hide its toggle elsewhere.
   document.getElementById("youtube-slower-shortcut").hidden =
     !/mac/i.test(navigator.userAgentData?.platform || navigator.platform || "");
   let state;
